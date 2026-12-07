@@ -1,0 +1,6 @@
+Character Lock: sheet(front/side)+ref+anchor verbatim/prompt; fixed seed; vary action. Negative: no face/outfit/species change.
+Sound Design: one voice ID/character, never re-voiced; bed rain -18dB+piano 72bpm; SFX rain/chime/meow; voice -12LUFS, duck -6dB.
+Visual Quality: 9:16 1080x1920 24fps Pixar-style 3D warm light; smooth slow push/pan only; one LUT all scenes.
+Prompt Formula: [ANCHOR name+traits+outfit+seed+ref]+[action]+[camera]+[style]+[voice+bed+SFX]+[negative]. Flow: sheet>still>image-to-video>voice/SFX>edit. Tools: image+video models, TTS, editor.
+Example Application: Milo, small orange tabby, big green eyes, blue knitted scarf, seed4217, milo_ref.png. S1 alone, gentle rain, unlit lantern, push-in. S2 lantern warm gold, rain sparkles, pan. S3 shares light with friends under one big umbrella, wide. Audio: rain+piano+milo_v1.
+Limitations & Quality Control: QC vs ref; reject limb/outfit/voice drift; redo failed scene, same seed/ref. One action/clip; paws/crowds drift first.
